@@ -1,0 +1,3 @@
+construct,items,cronbach_alpha
+privacy_score,"privacy_q1, privacy_q2",-0.575
+usability_score,"usability_q1, usability_q2, usability_q3",0.25

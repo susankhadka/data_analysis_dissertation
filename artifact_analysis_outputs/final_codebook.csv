@@ -1,0 +1,34 @@
+column,description,coding
+participant_id,Participant identifier,Text
+age_group,Age group,18–24 / 25–34 / 35–44
+role_group,Role group,Student / Young Professional / University Staff
+gender,Gender,Female / Male / Prefer not to say
+digital_skill,Digital skill level,Beginner / Intermediate / Advanced
+blockchain_familiarity,Prior familiarity with blockchain or digital identity,None / Low / Moderate / High
+task1_success,Task 1 success,"0=No, 1=Yes"
+task1_time_sec,Task 1 time in seconds,Numeric
+task1_help,Task 1 needed help,"0=No, 1=Yes"
+task2_success,Task 2 success,"0=No, 1=Yes"
+task2_time_sec,Task 2 time in seconds,Numeric
+task2_help,Task 2 needed help,"0=No, 1=Yes"
+task3_success,Task 3 success,"0=No, 1=Yes"
+task3_time_sec,Task 3 time in seconds,Numeric
+task3_help,Task 3 needed help,"0=No, 1=Yes"
+task4_success,Task 4 success,"0=No, 1=Yes"
+task4_time_sec,Task 4 time in seconds,Numeric
+task4_help,Task 4 needed help,"0=No, 1=Yes"
+task5_success,Task 5 success,"0=No, 1=Yes"
+task5_time_sec,Task 5 time in seconds,Numeric
+task5_help,Task 5 needed help,"0=No, 1=Yes"
+security_q1,The prototype seemed secure,Likert 1-5
+privacy_q1,The prototype protected user privacy,Likert 1-5
+privacy_q2,The selective disclosure feature was useful,Likert 1-5
+usability_q1,The wallet sign-in process was easy to understand,Likert 1-5
+usability_q2,The verification result was clear and understandable,Likert 1-5
+usability_q3,The interface was easy to use,Likert 1-5
+accessibility_q1,The system seemed accessible for ordinary users,Likert 1-5
+trust_q1,I would trust this system for university/student verification,Likert 1-5
+adoption_q1,I would be willing to use a system like this in real life,Likert 1-5
+liked_most,What participant liked most,Open text
+biggest_concern,Biggest concern,Open text
+improvement_suggestion,Suggested improvement,Open text

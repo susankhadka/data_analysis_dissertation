@@ -1,0 +1,10 @@
+item,mean,std,median,min,max,n_valid
+security_q1,4.25,0.63,4.0,3,5,40
+privacy_q1,4.075,0.656,4.0,3,5,40
+privacy_q2,4.15,0.77,4.0,2,5,40
+usability_q1,4.225,0.733,4.0,3,5,40
+usability_q2,3.975,0.891,4.0,2,5,40
+usability_q3,3.7,0.791,4.0,2,5,40
+accessibility_q1,3.65,0.802,4.0,2,5,40
+trust_q1,3.975,0.768,4.0,2,5,40
+adoption_q1,3.775,0.768,4.0,3,5,40

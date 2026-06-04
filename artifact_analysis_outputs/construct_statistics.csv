@@ -1,0 +1,7 @@
+construct,mean,std,median,n_valid
+security_score,4.25,0.63,4.0,40
+privacy_score,4.112,0.446,4.0,40
+usability_score,3.967,0.511,4.0,40
+accessibility_score,3.65,0.802,4.0,40
+trust_score,3.975,0.768,4.0,40
+adoption_score,3.775,0.768,4.0,40

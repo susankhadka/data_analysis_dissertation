@@ -1,0 +1,16 @@
+age_group,count,percent,variable,role_group,gender,digital_skill,blockchain_familiarity
+18–24,24,60.0,age_group,,,,
+25–34,12,30.0,age_group,,,,
+35–44,4,10.0,age_group,,,,
+,33,82.5,role_group,Student,,,
+,4,10.0,role_group,Young Professional,,,
+,3,7.5,role_group,University Staff,,,
+,22,55.0,gender,,Male,,
+,18,45.0,gender,,Female,,
+,27,67.5,digital_skill,,,Intermediate,
+,9,22.5,digital_skill,,,Advanced,
+,4,10.0,digital_skill,,,Beginner,
+,12,30.0,blockchain_familiarity,,,,Moderate
+,12,30.0,blockchain_familiarity,,,,Low
+,10,25.0,blockchain_familiarity,,,,None
+,6,15.0,blockchain_familiarity,,,,High

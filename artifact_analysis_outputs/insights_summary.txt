@@ -1,0 +1,26 @@
+ARTIFACT EVALUATION INSIGHTS SUMMARY
+==================================================
+Number of participants analysed: 40
+Missing expected columns: None
+
+TASK PERFORMANCE
+Task 1: success=97.5%, avg_time=33.83 sec, help=12.5%, difficulty_index=0.221
+Task 2: success=92.5%, avg_time=20.23 sec, help=10.0%, difficulty_index=0.058
+Task 3: success=95.0%, avg_time=42.5 sec, help=7.5%, difficulty_index=0.34
+Task 4: success=97.5%, avg_time=27.88 sec, help=7.5%, difficulty_index=0.131
+Task 5: success=87.5%, avg_time=38.67 sec, help=15.0%, difficulty_index=0.341
+Hardest task overall: Task 5
+
+PERCEPTION CONSTRUCTS
+security_score: mean=4.25, std=0.63
+privacy_score: mean=4.112, std=0.446
+usability_score: mean=3.967, std=0.511
+accessibility_score: mean=3.65, std=0.802
+trust_score: mean=3.975, std=0.768
+adoption_score: mean=3.775, std=0.768
+Highest-rated construct: security_score (4.25)
+Lowest-rated construct: accessibility_score (3.65)
+
+Top positive theme: Ease of use / simplicity (32 mentions)
+Top concern theme: Security / misuse risk (7 mentions)
+Top improvement theme: Strengthen security (6 mentions)

@@ -1,0 +1,25 @@
+column,invalid_count,rule
+task1_success,0,Must be 0 or 1
+task2_success,0,Must be 0 or 1
+task3_success,0,Must be 0 or 1
+task4_success,0,Must be 0 or 1
+task5_success,0,Must be 0 or 1
+task1_help,0,Must be 0 or 1
+task2_help,0,Must be 0 or 1
+task3_help,0,Must be 0 or 1
+task4_help,0,Must be 0 or 1
+task5_help,0,Must be 0 or 1
+security_q1,0,Must be between 1 and 5
+privacy_q1,0,Must be between 1 and 5
+privacy_q2,0,Must be between 1 and 5
+usability_q1,0,Must be between 1 and 5
+usability_q2,0,Must be between 1 and 5
+usability_q3,0,Must be between 1 and 5
+accessibility_q1,0,Must be between 1 and 5
+trust_q1,0,Must be between 1 and 5
+adoption_q1,0,Must be between 1 and 5
+task1_time_sec,0,Must be >= 0
+task2_time_sec,0,Must be >= 0
+task3_time_sec,0,Must be >= 0
+task4_time_sec,0,Must be >= 0
+task5_time_sec,0,Must be >= 0

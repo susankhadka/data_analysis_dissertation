@@ -1,0 +1,6 @@
+task,success_rate_percent,average_time_sec,std_time_sec,help_rate_percent,difficulty_index
+Task 1,97.5,33.83,6.22,12.5,0.221
+Task 2,92.5,20.23,6.33,10.0,0.058
+Task 3,95.0,42.5,8.75,7.5,0.34
+Task 4,97.5,27.88,7.42,7.5,0.131
+Task 5,87.5,38.67,6.82,15.0,0.341
